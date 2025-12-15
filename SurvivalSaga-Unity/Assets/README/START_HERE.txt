@@ -1,0 +1,15 @@
+SURVIVAL SAGA – UNITY DEMO
+
+IMPORT:
+Unity Hub → Add Project From Disk
+Select this folder
+Press Play
+
+FEATURES:
+• Zero-config LAN multiplayer (Host / Join)
+• Survival systems
+• Chapter Two entry
+• Demo-ready
+
+NOTE:
+Unity may auto-resolve networking packages on first open.
